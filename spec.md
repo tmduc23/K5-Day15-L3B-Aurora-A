@@ -121,7 +121,7 @@ flowchart LR
 - **Ai có thể bị hại nếu AI sai:** học viên học sai kiến thức trước buổi lab (mất giờ TA sửa, làm sai lab). Chặn: model chỉ trích mã đoạn, code bỏ mã không tồn tại; câu trả lời không còn mã hợp lệ thì không đưa ra; mỗi ý có link để học viên tự kiểm; không có căn cứ thì nói không có. Rủi ro còn lại: trích đúng mã nhưng diễn giải sai (lượt 2: B05, B18), và từ chối nhầm khi bài có nội dung (lượt 2: 6/26) — học viên mất công hỏi lại nhưng không học sai.
 
 ## §10. Phân công & changelog
-- Phân công có tên (theo chặng, chia cặp — guide "Cách chia việc"): Trần Minh Đức — PM, đào data preclass, canvas & spec · Trần Tùng Lâm — phỏng vấn học viên, `evidence/summary.md`, chi phí (`cost/`) · Trần Thị Nhài — bộ câu thử, metric, chạy và chấm eval · Ngô Ngọc Hải — `codebase/` (agent, công cụ, nối model), video demo.
+- Phân công có tên (theo chặng, chia cặp — guide "Cách chia việc"): Trần Minh Đức — PM, đào data preclass (`evidence/data-mining.md`, `count_time_btc.py`), canvas & spec, `codebase/agent.py` lượt 4, tính năng ôn tập (`quiz.py`, `build_bank.py`, `web.py`) · Trần Tùng Lâm — phỏng vấn học viên, `evidence/summary.md`, chi phí (`cost/`) · Trần Thị Nhài — bộ câu thử, metric, chạy và chấm eval · Ngô Ngọc Hải — `codebase/` (agent, công cụ, nối model), video demo.
 - Dùng AI vào việc gì (2–3 dòng; chi tiết `docs/ai-usage.md`): Claude Code viết code bản chạy thử và prompt, script đếm data, chọn câu hỏi thật vào bộ câu thử, chấm nháp cột `pass` theo `pass_criterion` (người duyệt lại), soạn nháp các mục spec / báo cáo từ số liệu đã chạy. Không dùng AI để tạo người được phỏng vấn, trích dẫn hay sửa kết quả các lượt.
 - Nhật ký thay đổi — **mọi thay đổi sau CP2 19:30 Thứ Sáu 27/11 phải có dòng ở đây**:
 

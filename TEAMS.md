@@ -11,7 +11,7 @@
 
 | STT | Họ và tên | Mã học viên | Vai trò | Phần việc chính |
 |---|---|---|---|---|
-| 1 | Trần Minh Đức | 2A202603977 | Đội trưởng | PM, data mining preclass, canvas & spec |
+| 1 | Trần Minh Đức | 2A202603977 | Đội trưởng | PM, data mining preclass, canvas & spec, agent lượt 4, tính năng ôn tập |
 | 2 | Trần Tùng Lâm | 2A202603893 | Thành viên | Phỏng vấn học viên, evidence/summary.md, cost/simulate.py |
 | 3 | Trần Thị Nhài | 2A202603911 | Thành viên | eval/benchmark.csv, eval/metric_spec.yaml, chạy eval |
 | 4 | Ngô Ngọc Hải | 2A202603939 | Thành viên | codebase/agent.py, tools.py, run.py |
