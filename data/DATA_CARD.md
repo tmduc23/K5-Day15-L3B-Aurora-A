@@ -55,3 +55,5 @@
 | Giới hạn | Phụ đề học viên tải lên lưu ở `data/videos/uploads/`, đã thêm vào `.gitignore`, không commit (có thể là nội dung riêng của khoá). Mã `V1-…` không trùng hệ mã `B1-…` của trợ giảng nên không so được với `expected` của bộ câu thử. Chỉ có lời nói, không có chữ trên slide |
 
 **Đề ôn tập đã sinh (`quiz/de-on-tap-*.md`, 3 file):** do model sinh từ Dataset 4 → là output, không phải dữ liệu nguồn hay bằng chứng; chưa có bộ câu thử / metric đo chất lượng đề (xem `eval/README.md` mục 2, "Phạm vi").
+
+**Ngân hàng câu hỏi ôn tập (`data/question_bank.json` + `quiz/ngan-hang-B1.md`, `ngan-hang-B2.md`, `ngan-hang-V1.md`):** 147 câu (B1 58 · B2 42 · V1 47; trắc nghiệm / điền khuyết / tự luận) do model sinh qua `codebase/build_bank.py`, code chỉ kiểm mã đoạn và câu trích có trong bài; cả 147 câu `da_duyet = false` (chưa qua người duyệt) → là output, không phải dữ liệu nguồn hay bằng chứng; chưa có bộ câu thử / metric đo đáp án đúng hay sai.

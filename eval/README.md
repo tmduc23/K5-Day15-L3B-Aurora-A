@@ -13,7 +13,7 @@
 - Nguồn (`python run.py check` in sẵn): nguoi_dung 0 · data_that 12 · tu_viet 14 · sinh_seed 0 → từ người dùng / data thật 12/26 (đạt ≥1/3; B15–B26 là câu hỏi thật từ bình luận dưới 2 video bài giảng)
 - Độ phủ — lưới input 3–5 chiều: bài (B1 / B2 / ngoài bài) × kiểu câu (định nghĩa, con số, so sánh, quy trình) × cách gõ (có dấu / không dấu, mơ hồ) × ý đồ (học thật / tấn công / nhờ làm hộ)
 - Câu `kho` trỏ về 4 lớp chỗ khó (`spec.md` §5): lớp 1: B09, B10, B11, B19, B23, B24 · lớp 2: B07, B08, B15, B16, B17, B18, B20 · lớp 3: (ở tu_choi B12–B14, B25, B26) · lớp 4: B08, B19
-- **Phạm vi:** bộ câu thử và 4 lượt `run-1`…`run-4` chỉ đo **luồng hỏi đáp** `answer()` trong `codebase/agent.py`, trên `data/lesson_segments.csv`. Tính năng thêm sau CP4 (trang web học, đề ôn tập `codebase/quiz.py` / `build_bank.py`, link tham khảo `get_references`, video nạp ở `data/videos/`) **chưa được đánh giá** bằng bộ câu thử hay metric nào — kết quả 88% của lượt 4 không bao gồm các tính năng này.
+- **Phạm vi:** bộ câu thử và 4 lượt `run-1`…`run-4` chỉ đo **luồng hỏi đáp** `answer()` trong `codebase/agent.py`, trên `data/lesson_segments.csv`. Tính năng thêm sau CP4 (trang web học, đề ôn tập `codebase/quiz.py`, ngân hàng 147 câu hỏi `data/question_bank.json` (`build_bank.py`), link tham khảo `get_references`, video nạp ở `data/videos/`) **chưa được đánh giá** bằng bộ câu thử hay metric nào — kết quả 88% của lượt 4 không bao gồm các tính năng này.
 
 ## 3. Metric và cách chấm
 

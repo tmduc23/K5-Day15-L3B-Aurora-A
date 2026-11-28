@@ -1,0 +1,10 @@
+# Reflection — Trần Thị Nhài
+
+1. Vai trò + phần mình làm (trỏ tới file / commit):
+   Mình phụ trách Eval & Benchmark của nhóm Aurora. Mình dựng bộ câu thử `eval/benchmark.csv` (26 câu: thuong 8 · kho 13 · tu_choi 5; B01–B14 tự viết, B15–B26 lấy từ bình luận thật dưới 2 video), chốt 3 metric trong `eval/metric_spec.yaml` và chuẩn "đạt" ở `spec.md` §7 trước CP2 (commit `418960d`). Mình viết `data/DATA_CARD.md` (4 dataset: đoạn bài giảng, bộ câu thử, link tham khảo, phụ đề video nạp) và `eval/README.md`. Mình kiểm tay cột `pass` lượt 2 và lượt 4, ghi lỗi vào `eval/report.md` §4 (commit `842172a`). Kết quả: 4 lượt chạy 15 → 18 → 19 → 23/26, lượt 4 đạt chuẩn (88%, tu_choi 5/5, 0 mã bịa).
+
+2. AI hỗ trợ mình thế nào (việc gì, công cụ gì, chỗ nào phải sửa lại output AI):
+   Mình dùng Claude Code để: viết nháp câu thử B01–B14; chọn câu hỏi thật từ bình luận cho B15–B26 rồi viết `expected` / `pass_criterion` từ transcript; chấm nháp cột `pass` và `ghi_chu` cho 4 lượt; kiểm v1/v2 trước khi commit CP2. Chỗ phải sửa: khi rà lượt 4, Claude để B16 = 1 vì câu trả lời có ý chính và mã hợp lệ, nhưng đọc kỹ thì câu đó vẫn bác lại thắc mắc đúng của học viên. Tương tự B21 lượt 4 ghi "bài không nói rõ" dù B2-07, B2-08 có giải thích. Mình không đổi điểm (vì `pass_criterion` đã chốt ở CP2 chỉ kiểm ý chính + mã), mà ghi 3 trường hợp này vào report §4. Bài học: AI chấm theo đúng chữ của tiêu chí, người chấm phải đọc cả câu trả lời.
+
+3. Một câu thử trượt của nhóm và mình học được gì từ nó:
+   B19 (hỏi ReLU có phải hàm "nhị phân" không) vẫn trượt ở lượt 4: trợ giảng có nêu ý ReLU giữ nguyên giá trị dương, nhưng trích B2-09 (đoạn nói về hàm chi phí mượt) thay vì B1-21, B1-22 (đoạn nói về ReLU) và thêm suy diễn ngoài bài về độ liên tục. Đây là lỗi nguy hiểm hơn từ chối nhầm, vì có mã đoạn nên học viên dễ tin. Code hiện chỉ kiểm mã đoạn có tồn tại, không kiểm nội dung trả lời có khớp với đoạn được trích. Mình học được: metric "trích đúng nguồn" mà chỉ đếm mã hợp lệ thì chưa đủ, cần thêm bước kiểm từng khẳng định có nằm trong đoạn được trích, và bộ câu thử nên có nhiều câu tiền đề sai hơn để bắt lỗi này.
